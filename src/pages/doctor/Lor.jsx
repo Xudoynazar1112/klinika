@@ -1,114 +1,129 @@
 import React from "react";
+import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
+import {
+  ClipboardCheck,
+  Microscope,
+  Phone,
+  ShieldCheck,
+  Sparkles,
+  Stethoscope,
+} from "lucide-react";
 import ServicePrice from "../../components/price/ServicePrice";
+import { ROUTES } from "../../app/provider/router";
 
 const Lor = () => {
+  const { t } = useTranslation();
+
+  const prices = [
+    { type: "Burun ichi blokadasi", price: "70 000" },
+    { type: "Burunni yuvish", price: "70 000" },
+    { type: "Eshitish naychasini puflash", price: "40 000" },
+    { type: "Hiqildoqqa shifobaxsh eritmalarni quyish", price: "60 000" },
+    { type: "Ingalyasiya / tubus", price: "30 000" },
+    { type: "Kompress", price: "25 000" },
+    { type: "Limfotrop in'yeksiya", price: "70 000" },
+    { type: "LOR maslahati", price: "110 000" },
+    { type: "LOR shifokorining qayta maslahati", price: "55 000" },
+    { type: "Quloq orqasiga in'yeksiya", price: "40 000" },
+    { type: "Quloq/tomoq/burundan begona jismni olish", price: "100 000" },
+    { type: "Quloqni yuvish", price: "70 000" },
+  ];
+
+  const stepIcons = [Stethoscope, Microscope, ClipboardCheck, ShieldCheck];
+  const steps = t("lorPage.steps", { returnObjects: true });
+
   return (
-    <>
-      <div className="grid md:grid-cols-2 place-items-center md:px-28 px-10 md:mt-20 gap-5">
-        <div className="flex flex-col gap-5 font-sans">
-          <h3 className="font-serif md:text-6xl text-3xl mt-5">
-            «Estelife medical center»da 24/7 LOR xizmati
-          </h3>
-          <p>
-            Estelife medical center barcha yoshdagi quloq, burun va tomoq
-            kasalliklariga chalingan bemorlarga yuqori malakali tibbiy yordam
-            ko’rsatadi. Siz otolaringologga siz uchun qulay bo’lgan vaqtda,
-            navbatlarsiz, ma’lumotnomalar va yo’nalishlarsiz tashrif
-            buyurishingiz mumkin. Barcha mutaxassislarimiz zamonaviy minimal
-            invaziv davolash usullari va eng yangi uskunalardan foydalanadilar.
-            Toshkentdagi eng yaxshi LOR shifokorlari kunu tun maslahatlar berib,
-            faol tibbiy va ilmiy faoliyat olib bormoqdalar.
-          </p>
-          <p>
-            Asoratlari qolishi xavfini va LOR kasalliklarining surunkali shaklga
-            o’tishini bartaraf etish uchun ularni o’z vaqtida tashxislash juda
-            muhim, shuning uchun otorinolaringologga tashrifingizni
-            kechiktirmang – Estelife medical center klinikasining eng yaxshi LOR
-            shifokorlari sizni kutmoqda!
-          </p>
-        </div>
-        <div>
-          <img src="/images/doctor.jpg" className="w-[30rem]" alt="lor" />
-        </div>
-      </div>
-      <div className="md:px-48 px-10 py-10">
-        <h3 className="md:text-6xl text-3xl mb-5">Lor xizmat narxlari</h3>
-        <div className="grid md:grid-cols-3 grid-cols-1 gap-5">
-          <ServicePrice type={"Burun ichi blokadasi"} price={"70.000"} />
-          <ServicePrice type={"Burunni yuvish"} price={"70.000"} />
-          <ServicePrice type={"Eshitish naychasini puflash"} price={"40.000"} />
-          <ServicePrice
-            type={"Hiqildoqqa shifobaxsh eritmalarni quyish"}
-            price={"60.000"}
-          />
-          <ServicePrice type={"Ingalyasiya/tubus"} price={"30.000"} />
-          <ServicePrice type={"Kompress"} price={"25.000"} />
-          <ServicePrice type={"Limfotrop in'yeksiya"} price={"70.000"} />
-          <ServicePrice type={"LOR maslahati"} price={"110.000"} />
-          <ServicePrice
-            type={"LOR shifokorining qayta maslahati"}
-            price={"55.000"}
-          />
-          <ServicePrice type={"Quloq orqasiga in'yeksiya"} price={"40.000"} />
-          <ServicePrice
-            type={"Quloq/tomoq/burun bo'shlig'idan begona jismni olib tashlash"}
-            price={"100.000"}
-          />
-          <ServicePrice type={"Quloqni yuvish"} price={"70.000"} />
-        </div>
-      </div>
-      <div className="w-full md:px-28 px-10">
-        <h3 className="text-center md:text-6xl text-3xl md:my-10">Tashxis turlari va bosqichlari</h3>
-        <div className="grid md:grid-cols-4 grid-cols-1 place-items-center mt-3 w-full ">
-          <div className="w-64 flex flex-col items-center">
-            <img
-              src="https://www.biogenmed.uz/wp-content/uploads/2022/04/our-services-otolar.svg"
-              alt="ko'rik"
-            />
-            <p className="text-xl font-semibold my-3">Ko'rik</p>
-            <p className="text-center text-slate-400">
-              Bemorning umumiy holatini baholash va organlar va tizimlarning
-              fizik tekshiruvi o’tkaziladi
+    <div className="w-full">
+      {/* Hero */}
+      <section className="bg-gradient-to-br from-[#E1FDFE]/70 via-white to-teal-50/40 dark:from-slate-900 dark:via-slate-950 dark:to-slate-900 py-14 border-b border-slate-200/70 dark:border-slate-800">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10 items-center">
+          <div className="space-y-5">
+            <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#00959B]/10 text-[#00959B] text-sm font-semibold">
+              <Sparkles className="w-4 h-4" />
+              <span>{t("lorPage.badge")}</span>
+            </span>
+            <h1 className="font-display text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white leading-tight">
+              {t("lorPage.title")}
+            </h1>
+            <p className="text-slate-600 dark:text-slate-300 leading-relaxed">
+              {t("lorPage.p1")}
             </p>
-          </div>
-          <div className="w-64 flex flex-col items-center">
-            <img
-              src="https://www.biogenmed.uz/wp-content/uploads/2022/04/our-services-ultrasound.svg"
-              alt="tekshiruv"
-            />
-            <p className="text-xl font-semibold my-3">Tekshiruv</p>
-            <p className="text-center text-slate-400">
-              Tashxisni tasdiqlash uchun turli xil laboratoriya va instrumental
-              tekshirish usullari qo’llaniladi
+            <p className="text-slate-600 dark:text-slate-300 leading-relaxed">
+              {t("lorPage.p2")}
             </p>
-          </div>
-          <div className="w-64 flex flex-col items-center">
-            <img
-              src="https://www.biogenmed.uz/wp-content/uploads/2022/04/doctor-2-r.svg"
-              alt="davolash"
-            />
-            <p className="text-xl font-semibold my-3">Davolash</p>
-            <p className="text-center text-slate-400">
-              Tekshiruv natijalariga ko’ra, tashxis qo’yiladi va davolash
-              taktikasi tanlanadi
-            </p>
-          </div>
-          <div className="w-64 flex flex-col items-center">
-            <div className="text-[#00959B]">
-              <img
-                src="	https://www.biogenmed.uz/wp-content/uploads/2022/04/our-services-otolar.svg"
-                alt="natija"
-              />
+            <div className="flex flex-wrap gap-3 pt-2">
+              <Link
+                to={ROUTES.CONTACT}
+                className="px-6 py-3 rounded-xl bg-[#00959B] hover:bg-[#007d82] text-white font-semibold shadow-sm transition-all"
+              >
+                {t("bookAppointment")}
+              </Link>
+              <a
+                href="tel:+998991100033"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 font-semibold hover:border-[#00959B] transition-all"
+              >
+                <Phone className="w-4 h-4 text-[#00959B]" />
+                <span>{t("call")}</span>
+              </a>
             </div>
-            <p className="text-xl font-semibold my-3">Natija</p>
-            <p className="text-center text-slate-400">
-              Shifokorning ko’rsatmalariga qat’iy rioya qilish va
-              ko’rsatkichlarni kuzatish muvaffaqiyatli davolanishning kalitidir
-            </p>
+          </div>
+
+          <div className="flex justify-center">
+            <img
+              src="/images/doctor.jpg"
+              alt="LOR Doctor"
+              className="w-full max-w-md h-[360px] sm:h-[420px] object-cover rounded-3xl shadow-2xl border-4 border-white dark:border-slate-800"
+            />
           </div>
         </div>
-      </div>
-    </>
+      </section>
+
+      {/* Price List */}
+      <section className="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 className="font-display text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white mb-8">
+          {t("lorPage.priceTitle")}
+        </h2>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          {prices.map((item, idx) => (
+            <ServicePrice key={idx} type={item.type} price={item.price} />
+          ))}
+        </div>
+      </section>
+
+      {/* Steps */}
+      <section className="py-16 bg-slate-50 dark:bg-slate-900/40 border-t border-slate-200/70 dark:border-slate-800/70">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="font-display text-3xl sm:text-4xl font-bold text-center text-slate-900 dark:text-white mb-12">
+            {t("lorPage.stepsTitle")}
+          </h2>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {steps.map((step, idx) => {
+              const Icon = stepIcons[idx] || Stethoscope;
+              return (
+                <div
+                  key={idx}
+                  className="relative p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-card flex flex-col items-center text-center"
+                >
+                  <span className="absolute top-4 right-4 text-xs font-bold text-slate-400">
+                    0{idx + 1}
+                  </span>
+                  <div className="w-14 h-14 rounded-2xl bg-[#00959B]/10 text-[#00959B] flex items-center justify-center mb-4">
+                    <Icon className="w-7 h-7" />
+                  </div>
+                  <h3 className="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">
+                    {step.title}
+                  </h3>
+                  <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                    {step.desc}
+                  </p>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+    </div>
   );
 };
 

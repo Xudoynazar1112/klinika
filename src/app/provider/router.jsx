@@ -1,28 +1,34 @@
 import { createBrowserRouter } from "react-router-dom";
 import MainWrapper from "../../global/MainWrapper";
-import Home from '../../pages/home/Home'
+import Home from "../../pages/home/Home";
+import About from "../../pages/about/About";
+import Services from "../../pages/Services/Services";
 import NotFound from "../../pages/notFound/NotFound";
 import Lor from "../../pages/doctor/Lor";
 import Contact from "../../pages/contact/Contact";
 import Ekg from "../../pages/doctor/Ekg";
 import Uzi from "../../pages/doctor/Uzi";
+import Urolog from "../../pages/doctor/Urolog";
 
-// Route constants
 export const ROUTES = {
-  HOME: '/',
-  SERVICES: '/services',
-  LOR: '/lor',
-  EKG: '/ekg',
-  UZI: '/uzi',
-  CONTACT: '/contact',
-  ABOUT: '/about',
+  HOME: "/",
+  SERVICES: "/services",
+  LOR: "/lor",
+  EKG: "/ekg",
+  UZI: "/uzi",
+  UROLOG: "/urolog",
+  CONTACT: "/contact",
+  ABOUT: "/about",
 };
 
-// Route configuration
 const routes = [
   {
     path: ROUTES.HOME,
     element: <Home />,
+  },
+  {
+    path: ROUTES.SERVICES,
+    element: <Services />,
   },
   {
     path: ROUTES.LOR,
@@ -37,8 +43,8 @@ const routes = [
     element: <Uzi />,
   },
   {
-    path: ROUTES.SERVICES,
-    element: <Lor />,
+    path: ROUTES.UROLOG,
+    element: <Urolog />,
   },
   {
     path: ROUTES.CONTACT,
@@ -46,7 +52,7 @@ const routes = [
   },
   {
     path: ROUTES.ABOUT,
-    element: <NotFound />, // TODO: Create About page
+    element: <About />,
   },
   {
     path: "*",

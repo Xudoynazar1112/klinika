@@ -1,35 +1,214 @@
 {
-    "header": {
-        "haqida": "Klinika haqida",
-        "xizmatlar": "Xizmatlar",
-        "services": {
-            "ekg": "EKG",
-            "lor": "Lor",
-            "uzi": "UZI"
-        },
-        "aloqa": "Aloqa",
-        "uz": "O'zbek",
-        "ru": "Rus",
-        "en": "Ingiliz"
+  "header": {
+    "home": "Bosh sahifa",
+    "haqida": "Klinika haqida",
+    "xizmatlar": "Xizmatlar",
+    "allServices": "Barcha xizmatlar",
+    "services": {
+      "ekg": "EKG",
+      "lor": "LOR (24/7)",
+      "uzi": "UZI diagnostika",
+      "urolog": "Urologiya"
     },
-    "home": {
-        "soglik": "Sizning sog'ligingiz - bizning ishimiz",
-        "soglik-body": "Estelife tibbiyot markazi - Toshkent shahridagi xususiy klinika boʻlib, u yerda ishlaydi ajoyib shifokorlar jamoasi. Biz o'z fuqarolarimizni juda xohlaymiz jahon tibbiyotining barcha yutuqlari mamlakat uchun mavjud bo'ldi",
-        "manzil": "Manzil"
+    "aloqa": "Aloqa",
+    "uz": "O'zbek",
+    "ru": "Rus",
+    "en": "Ingliz"
+  },
+  "call": "Qo'ng'iroq",
+  "bookAppointment": "Qabulga yozilish",
+  "learnMore": "Batafsil",
+  "viewPrices": "Narxlarni ko'rish",
+  "backHome": "Bosh sahifaga qaytish",
+  "currency": "so'm",
+  "home": {
+    "badge": "24/7 Tibbiy yordam • Toshkent",
+    "soglik": "Sizning sog'lig'ingiz — bizning asosiy maqsadimiz",
+    "soglik-body": "Estelife tibbiyot markazi — Toshkent shahridagi zamonaviy xususiy klinika bo'lib, tajribali shifokorlar jamoasi va ilg'or diagnostika texnologiyalari bilan kunu tun xizmatingizda.",
+    "manzil": "Manzil va aloqa",
+    "statusTitle": "Klinika ochiq",
+    "statusDesc": "24/7 navbatsiz qabul",
+    "stats": {
+      "hours": "24/7",
+      "hoursLabel": "Uzluksiz ish vaqti",
+      "doctors": "20+",
+      "doctorsLabel": "Malakali shifokorlar",
+      "patients": "15,000+",
+      "patientsLabel": "Mamnun bemorlar",
+      "directions": "12+",
+      "directionsLabel": "Tibbiy yo'nalishlar"
     },
-    "call": "Qo'ng'iroq",
-    "homeComp": {
-        "head1": "ISH VAQTI",
-        "body1": "Biz kuniga 24 soat, haftada etti kun ishlaymiz. Shuning uchun, siz uchun qulay bo'lgan uchrashuv vaqtini tanlash siz uchun oson bo'ladi.",
-        "head2": "ZAMONAVIY USKUNALAR",
-        "body2": "Biz klinikalarni eng yangi stomatologiya texnologiyalari bilan jihozlaymiz, ular birgalikda aniq tashxis qo'yish imkonini beradi.",
-        "head3": "KONFORT VA DIQQAT",
-        "body3": "Biz har xil ixtisoslikdagi stomatologlar ishtirok etadigan keng qamrovli diagnostika ishlarini olib boramiz."
+    "whyTitle": "Nima uchun Estelife?",
+    "whySubtitle": "Har bir bemorga individual yondashuv, aniq tashxis va qulay sharoitlar",
+    "servicesTitle": "Asosiy yo'nalishlarimiz",
+    "servicesSubtitle": "Eng ko'p talab qilinadigan tibbiy xizmatlar va mutaxassislar qabuli",
+    "departmentsTitle": "Klinika bo'limlari va mutaxassislar",
+    "departmentsSubtitle": "Zamonaviy uskunalar va yuqori malakali shifokorlar bir joyda",
+    "ctaTitle": "Shifokor maslahatiga ehtiyojingiz bormi?",
+    "ctaDesc": "Hoziroq qo'ng'iroq qiling yoki onlayn ariza qoldiring — mutaxassislarimiz siz bilan tezda bog'lanadi."
+  },
+  "homeComp": {
+    "head1": "24/7 ISH VAQTI",
+    "body1": "Biz haftaning 7 kuni, sutkasiga 24 soat ishlaymiz. O'zingizga qulay vaqtda navbatsiz qabulga kelishingiz mumkin.",
+    "head2": "ZAMONAVIY USKUNALAR",
+    "body2": "Ekspert darajadagi UZI, EKG, laboratoriya va endoskopik uskunalar yordamida tezkor va aniq tashxis qo'yamiz.",
+    "head3": "QULAYLIK VA E'TIBOR",
+    "body3": "Har bir bemorga alohida e'tibor, shinam palatalar va tajribali shifokorlar nazorati ostida sifatli davolash."
+  },
+  "klinika": {
+    "head": "Klinika haqida",
+    "body1": "«Estelife medical center» tibbiyot markazi keng turdagi tibbiy va ambulator-diagnostika xizmatlarini taklif etuvchi zamonaviy muassasadir. Markazda ko'p yillik tajribaga ega shifokorlar va tibbiyot fanlari nomzodlari faoliyat yuritadi.",
+    "body2": "Klinikamizda ekspert ultratovush tekshiruvi (UZI), doppler-exokardiografiya, EKG, avtomatlashtirilgan laboratoriya va zamonaviy LOR uskunalari qo'llaniladi.",
+    "body3": "Fizioterapiya va statsionar bo'limlarimizda elektroterapiya, terapevtik massaj va kompleks reabilitatsiya muolajalari o'tkaziladi.",
+    "missionTitle": "Bizning missiyamiz",
+    "missionDesc": "Jahon tibbiyotining eng ilg'or yutuqlarini yurtimiz aholisi uchun qulay, shaffof va sifatli tarzda taqdim etish.",
+    "values": [
+      "Aniq va tezkor diagnostika",
+      "Xalqaro standartlarga mos davolash",
+      "24/7 shoshilinch va rejali qabul",
+      "Shaffof narxlar va halol xizmat"
+    ]
+  },
+  "servicesPage": {
+    "title": "Tibbiy xizmatlarimiz",
+    "subtitle": "Estelife medical center klinikasida barcha asosiy diagnostika va davolash yo'nalishlari mavjud",
+    "categories": {
+      "all": "Barchasi",
+      "diagnostics": "Diagnostika",
+      "specialists": "Mutaxassislar",
+      "therapy": "Davolash va statsionar"
     },
-    "klinika": {
-        "head": "Klinika haqida",
-        "body1": "“Estelife medical center” tibbiyot markazi keng turdagi tibbiy xizmatlar, jumladan, ambulator diagnostika xizmatlarini taklif etuvchi muassasa hisoblanadi. Markaz ko‘p yillik tajribaga ega bo‘lgan tibbiyot fanlari doktorlari va nomzodlaridan iborat bo‘lib, ular qisqa vaqt ichida to‘g‘ri tashxis qo‘yish va har qanday kasallikni davolash uchun optimal davolash kursini taklif qilish imkoniyatiga ega.",
-        "body2": "Markazda eng zamonaviy uskunalar, jumladan, ekspert ultratovush tekshiruvi, dopller-ekokardiyografiya, EKG, avtomatlashtirilgan laboratoriya va boshqa ko‘plab uskunalardan foydalaniladi.",
-        "body3": "Markazning fizioterapiya bo‘limida elektroterapiyaning barcha turlari, parafin-ozokerit bilan davolash va terapevtik massaj amalga oshirilib, har qanday kasallikdan xalos bo‘lish, salomatligingizni mustahkamlash imkonini beradi."
+    "items": {
+      "lor": {
+        "title": "LOR (Otorinolaringologiya) 24/7",
+        "desc": "Quloq, burun va tomoq kasalliklarini zamonaviy endoskopik va og'riqsiz usullarda davolash."
+      },
+      "uzi": {
+        "title": "UZI diagnostika",
+        "desc": "Ichki organlar, homiladorlik, qalqonsimon bez va qon tomirlarining ekspert ultratovush tekshiruvi."
+      },
+      "ekg": {
+        "title": "EKG va Kardiologiya",
+        "desc": "Yurak faoliyatini tezkor elektrokardiografiya qilish va kardiolog maslahati."
+      },
+      "urolog": {
+        "title": "Urologiya",
+        "desc": "Erkaklar va ayollar siydik-tanosil tizimi kasalliklarini aniq tashxislash va davolash."
+      },
+      "terapevt": {
+        "title": "Terapevt",
+        "desc": "Umumiy salomatlik ko'rigi, shamollash va ichki kasalliklarni kompleks davolash."
+      },
+      "nevrolog": {
+        "title": "Nevropatologiya",
+        "desc": "Asab tizimi, bosh og'rig'i, umurtqa va uyqu buzilishlarini zamonaviy davolash."
+      },
+      "ginekolog": {
+        "title": "Ginekologiya",
+        "desc": "Ayollar salomatligi, profilaktik ko'riklar va zamonaviy ginekologik muolajalar."
+      },
+      "lab": {
+        "title": "Laboratoriya",
+        "desc": "Avtomatlashtirilgan tizimda barcha turdagi qon, siydik va biokimyoviy tahlillar."
+      },
+      "statsionar": {
+        "title": "Kunduzgi va 24/7 statsionar",
+        "desc": "Shinam palatalar, doimiy shifokor nazorati va fizioterapiya muolajalari."
+      }
     }
+  },
+  "lorPage": {
+    "badge": "24/7 Navbatsiz qabul",
+    "title": "«Estelife medical center»da 24/7 LOR xizmati",
+    "p1": "Estelife medical center barcha yoshdagi quloq, burun va tomoq kasalliklariga chalingan bemorlarga yuqori malakali tibbiy yordam ko'rsatadi. Otolaringologga siz uchun qulay bo'lgan vaqtda, navbatlarsiz tashrif buyurishingiz mumkin.",
+    "p2": "Asoratlar va kasallikning surunkali shaklga o'tishini oldini olish uchun o'z vaqtida tashxis qo'yish juda muhim. Mutaxassislarimiz zamonaviy minimal invaziv usullardan foydalanadilar.",
+    "priceTitle": "LOR xizmat narxlari",
+    "stepsTitle": "Tashxis va davolash bosqichlari",
+    "steps": [
+      { "title": "Ko'rik", "desc": "Bemorning umumiy holatini baholash va LOR a'zolarini fizik tekshirish." },
+      { "title": "Tekshiruv", "desc": "Tashxisni aniqlashtirish uchun laboratoriya va instrumental usullar." },
+      { "title": "Davolash", "desc": "Tekshiruv natijalariga ko'ra individual va samarali davolash rejasi." },
+      { "title": "Natija", "desc": "Shifokor kuzatuvi ostida to'liq sog'ayish va profilaktika." }
+    ]
+  },
+  "uziPage": {
+    "badge": "Ekspert darajadagi apparatlar",
+    "title": "Yuqori aniqlikdagi UZI diagnostika",
+    "desc": "Klinikamizda zamonaviy ekspert ultratovush apparatlari yordamida barcha ichki organlar, homiladorlik va qon tomirlarining xavfsiz hamda og'riqsiz tekshiruvi 24/7 amalga oshiriladi.",
+    "typesTitle": "Qaysi organlar tekshiriladi?",
+    "types": [
+      "Qorin bo'shlig'i (jigar, o't pufagi, oshqozon osti bezi, taloq)",
+      "Buyrak va siydik chiqarish tizimi",
+      "Qalqonsimon bez va sut bezlari",
+      "Kichik chanoq a'zolari va ginekologik UZI",
+      "Homiladorlik skriningi (1, 2, 3-trimestr)",
+      "Qon tomirlar dopplerografiyasi va Exokardiografiya"
+    ],
+    "prepTitle": "Tekshiruvga tayyorgarlik",
+    "prepDesc": "Qorin bo'shlig'i UZI tekshiruvi uchun 6-8 soat och qoringa kelish tavsiya etiladi. Kichik chanoq va siydik pufagi tekshiruvi uchun esa tekshiruvdan 1 soat oldin 0.5-1 litr gazsiz suv ichish maqsadga muvofiq.",
+    "priceTitle": "UZI xizmat narxlari"
+  },
+  "ekgPage": {
+    "badge": "Tezkor yurak tekshiruvi",
+    "title": "EKG va Yurak diagnostikasi",
+    "desc": "Elektrokardiografiya (EKG) — yurak ritmi, qon aylanishi va yurak mushaklari holatini bir necha daqiqa ichida aniq ko'rsatib beruvchi mutlaqo og'riqsiz va xavfsiz tekshiruv.",
+    "whenTitle": "Qachon EKG qildirish kerak?",
+    "whenList": [
+      "Ko'krak qafasida og'riq yoki sanchiq sezilganda",
+      "Yurak urishi tezlashishi yoki notekis urishida",
+      "Nafas qisishi, bosh aylanishi va holsizlikda",
+      "Qon bosimi tez-tez oshib tushganda",
+      "Profilaktik ko'rik va operatsiyadan oldin"
+    ],
+    "priceTitle": "EKG va Kardiologiya narxlari"
+  },
+  "urologPage": {
+    "badge": "Maxfiy va professional yondashuv",
+    "title": "Toshkentdagi tajribali urolog",
+    "desc": "«Estelife medical center» klinikasida yuqori malakali urolog-xirurg shifokorlar qabul olib boradi. Har bir bemorga individual yondashuv va to'liq maxfiylik kafolatlanadi.",
+    "specialistTitle": "Urologiya mutaxassisi",
+    "servicesTitle": "Bizning xizmatlar",
+    "priceTitle": "Urologiya xizmat narxlari",
+    "askTelegram": "Telegram orqali savol berish"
+  },
+  "contact": {
+    "title": "Biz bilan bog'laning",
+    "subtitle": "Savolingiz bormi yoki qabulga yozilmoqchimisiz? Ma'lumotlaringizni qoldiring, operatorlarimiz 10 daqiqa ichida siz bilan bog'lanadi.",
+    "formTitle": "Qabulga yozilish",
+    "nameLabel": "Ismingiz",
+    "namePlaceholder": "Ismingizni kiriting",
+    "phoneLabel": "Telefon raqamingiz",
+    "phonePlaceholder": "+998 99 110 00 33",
+    "submit": "Ariza yuborish",
+    "submitting": "Yuborilmoqda...",
+    "successTitle": "Arizangiz qabul qilindi!",
+    "successDesc": "Xabaringiz muvaffaqiyatli yuborildi. Tez orada mutaxassislarimiz siz bilan bog'lanadi.",
+    "sendAnother": "Yana ariza yuborish",
+    "errorName": "Ism kiritish majburiy",
+    "errorPhoneReq": "Telefon raqam kiritish majburiy",
+    "errorPhoneInvalid": "Noto'g'ri telefon raqam formati (masalan: +998991100033)",
+    "errorSubmit": "Xabar yuborishda xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring.",
+    "infoTitle": "Aloqa ma'lumotlari",
+    "addressLabel": "Manzil",
+    "addressValue": "Toshkent sh., Sebzor (Uchtepa tumani, 26-blok, 24a/1-bino)",
+    "hoursLabel": "Ish vaqti",
+    "hoursValue": "Dushanba – Yakshanba, 24/7",
+    "phoneLabelInfo": "Telefon raqamlar",
+    "emailLabel": "Elektron pochta"
+  },
+  "footer": {
+    "clinicTitle": "Ko'p tarmoqli «Estelife medical center»",
+    "addressLabel": "Manzil:",
+    "address": "Sebzor, Toshkent",
+    "hoursLabel": "Ish vaqti:",
+    "hours": "Du–Yak 24/7 uzluksiz",
+    "license": "«Estelife tibbiyot markazi» • Litsenziya № L041-01148-78/00287864 (25.12.2020) • Uchtepa tumani, 26-blok, 24a/1-bino, 1-qavat",
+    "quickLinks": "Sahifalar",
+    "departments": "Bo'limlar",
+    "socials": "Ijtimoiy tarmoqlar"
+  },
+  "notFound": {
+    "title": "Sahifa topilmadi",
+    "desc": "Kechirasiz, siz qidirayotgan sahifa mavjud emas yoki boshqa manzilga ko'chirilgan."
+  }
 }

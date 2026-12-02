@@ -1,35 +1,214 @@
 {
-    "header": {
-        "haqida": "About Hospital",
-        "xizmatlar": "Services",
-        "services": {
-            "ekg": "EKG",
-            "lor": "Lor",
-            "uzi": "UZI"
-        },
-        "aloqa": "Contact",
-        "uz": "Uzbek",
-        "ru": "Russian",
-        "en": "English"
+  "header": {
+    "home": "Home",
+    "haqida": "About Clinic",
+    "xizmatlar": "Services",
+    "allServices": "All Services",
+    "services": {
+      "ekg": "EKG",
+      "lor": "ENT (24/7)",
+      "uzi": "Ultrasound (UZI)",
+      "urolog": "Urology"
     },
-    "home": {
-        "soglik": "Your health is our business",
-        "soglik-body": "Estelife Medical Center is a private clinic in Tashkent, with an excellent team of doctors. We want our citizens to have all the achievements of world medicine available to the country",
-        "manzil": "Address"
+    "aloqa": "Contact",
+    "uz": "Uzbek",
+    "ru": "Russian",
+    "en": "English"
+  },
+  "call": "Call Now",
+  "bookAppointment": "Book Appointment",
+  "learnMore": "Learn More",
+  "viewPrices": "View Prices",
+  "backHome": "Back to Home",
+  "currency": "UZS",
+  "home": {
+    "badge": "24/7 Medical Care • Tashkent",
+    "soglik": "Your health is our top priority",
+    "soglik-body": "Estelife Medical Center is a modern private clinic in Tashkent featuring an experienced team of doctors and advanced diagnostic equipment available around the clock.",
+    "manzil": "Address & Contact",
+    "statusTitle": "Clinic is Open",
+    "statusDesc": "24/7 walk-in & appointments",
+    "stats": {
+      "hours": "24/7",
+      "hoursLabel": "Round-the-clock care",
+      "doctors": "20+",
+      "doctorsLabel": "Qualified doctors",
+      "patients": "15,000+",
+      "patientsLabel": "Happy patients",
+      "directions": "12+",
+      "directionsLabel": "Medical departments"
     },
-    "call": "Call",
-    "homeComp": {
-        "head1": "WORKING TIME",
-        "body1": "We work 24 hours a day, seven days a week. Therefore, it will be easy for you to choose a meeting time that is convenient for you.",
-        "head2": "MODERN EQUIPMENT",
-        "body2": "We equip clinics with the latest dental technologies, which together allow accurate diagnosis.",
-        "head3": "COMFORT AND ATTENTION",
-        "body3": "We carry out extensive diagnostic work involving dentists of various specialties."
+    "whyTitle": "Why Choose Estelife?",
+    "whySubtitle": "Personalized care, accurate diagnostics, and comfortable environment for every patient",
+    "servicesTitle": "Core Departments",
+    "servicesSubtitle": "Our most requested medical services and specialist consultations",
+    "departmentsTitle": "Departments & Specialists",
+    "departmentsSubtitle": "Modern medical technology and experienced doctors in one place",
+    "ctaTitle": "Need a doctor's consultation?",
+    "ctaDesc": "Call us right now or submit an online request — our medical team will get back to you promptly."
+  },
+  "homeComp": {
+    "head1": "24/7 WORKING HOURS",
+    "body1": "We are open 24 hours a day, 7 days a week, making it easy to visit at a time that suits you without long queues.",
+    "head2": "MODERN EQUIPMENT",
+    "body2": "Expert-class ultrasound, EKG, automated laboratory, and endoscopic systems for fast and accurate diagnosis.",
+    "head3": "COMFORT & CARE",
+    "body3": "Individual attention to every patient, cozy recovery rooms, and evidence-based treatment."
+  },
+  "klinika": {
+    "head": "About the Clinic",
+    "body1": "Estelife Medical Center is a multidisciplinary private clinic offering comprehensive outpatient diagnostics and treatment. Our team includes experienced physicians and medical PhDs.",
+    "body2": "We utilize state-of-the-art equipment, including expert ultrasound (UZI), Doppler echocardiography, EKG, an automated laboratory, and modern ENT systems.",
+    "body3": "Our physiotherapy and inpatient departments offer electrotherapy, therapeutic massage, and personalized rehabilitation.",
+    "missionTitle": "Our Mission",
+    "missionDesc": "To make the latest achievements of modern medicine accessible, comfortable, and transparent for everyone.",
+    "values": [
+      "Fast and accurate diagnostics",
+      "International treatment standards",
+      "24/7 emergency and scheduled care",
+      "Transparent pricing and trusted service"
+    ]
+  },
+  "servicesPage": {
+    "title": "Our Medical Services",
+    "subtitle": "Comprehensive diagnostics, specialist consultations, and inpatient care at Estelife Medical Center",
+    "categories": {
+      "all": "All",
+      "diagnostics": "Diagnostics",
+      "specialists": "Specialists",
+      "therapy": "Therapy & Inpatient"
     },
-    "klinika": {
-        "head": "About the clinic",
-        "body1": "Estelife medical center - medical center is an institution that offers a wide range of medical services, including outpatient diagnostic services. The center consists of doctors and candidates of medical sciences with many years of experience, who are able to make the correct diagnosis in a short time and suggest the optimal course of treatment for the treatment of any disease.",
-        "body2": "The center uses state-of-the-art equipment, including expert ultrasound examination, Doppler echocardiography, EKG, automated laboratory and many other equipment.",
-        "body3": "In the center's physiotherapy department, all types of electrotherapy, paraffin-ozokerite treatment, and therapeutic massage are performed, allowing you to get rid of any disease and improve your health."
+    "items": {
+      "lor": {
+        "title": "ENT (Otolaryngology) 24/7",
+        "desc": "Modern endoscopic and painless treatment for ear, nose, and throat conditions."
+      },
+      "uzi": {
+        "title": "Ultrasound (UZI)",
+        "desc": "Expert ultrasound imaging for internal organs, pregnancy, thyroid, and blood vessels."
+      },
+      "ekg": {
+        "title": "EKG & Cardiology",
+        "desc": "Fast electrocardiography heart checkups and experienced cardiologist consultations."
+      },
+      "urolog": {
+        "title": "Urology",
+        "desc": "Accurate diagnostics and confidential treatment for urological conditions."
+      },
+      "terapevt": {
+        "title": "General Therapy",
+        "desc": "Primary health checkups and comprehensive treatment of internal diseases."
+      },
+      "nevrolog": {
+        "title": "Neurology",
+        "desc": "Diagnosis and treatment of nervous system disorders, headaches, and sleep issues."
+      },
+      "ginekolog": {
+        "title": "Gynecology",
+        "desc": "Women's healthcare, preventive checkups, and modern gynecological procedures."
+      },
+      "lab": {
+        "title": "Laboratory",
+        "desc": "Automated blood, urine, and biochemical lab testing with fast results."
+      },
+      "statsionar": {
+        "title": "Day & 24/7 Inpatient Care",
+        "desc": "Comfortable rooms, continuous medical supervision, and physiotherapy."
+      }
     }
+  },
+  "lorPage": {
+    "badge": "24/7 Walk-in Care",
+    "title": "24/7 ENT Services at Estelife Medical Center",
+    "p1": "Estelife Medical Center provides high-quality ENT care for patients of all ages. Visit our otolaryngologists at any time without queues or referrals.",
+    "p2": "Timely diagnosis prevents complications and chronic conditions. Our specialists use modern, minimally invasive treatment methods.",
+    "priceTitle": "ENT Service Prices",
+    "stepsTitle": "Diagnosis & Treatment Steps",
+    "steps": [
+      { "title": "Examination", "desc": "Assessment of general health and physical ENT examination." },
+      { "title": "Testing", "desc": "Laboratory and instrumental diagnostics to confirm findings." },
+      { "title": "Treatment", "desc": "Personalized, effective treatment plan based on test results." },
+      { "title": "Recovery", "desc": "Follow-up care and monitoring for complete recovery." }
+    ]
+  },
+  "uziPage": {
+    "badge": "Expert-Class Imaging",
+    "title": "High-Precision Ultrasound (UZI)",
+    "desc": "Safe and painless ultrasound diagnostics for internal organs, pregnancy, and blood vessels available 24/7 on expert-grade equipment.",
+    "typesTitle": "What We Examine",
+    "types": [
+      "Abdominal organs (liver, gallbladder, pancreas, spleen)",
+      "Kidneys and urinary tract",
+      "Thyroid and mammary glands",
+      "Pelvic organs and gynecological ultrasound",
+      "Pregnancy screening (1st, 2nd, 3rd trimester)",
+      "Vascular Doppler and Echocardiography"
+    ],
+    "prepTitle": "Preparation Tips",
+    "prepDesc": "For abdominal ultrasound, please fast for 6–8 hours prior to your visit. For pelvic or bladder ultrasound, drink 0.5–1 liter of still water 1 hour before the exam.",
+    "priceTitle": "Ultrasound Service Prices"
+  },
+  "ekgPage": {
+    "badge": "Fast Heart Checkup",
+    "title": "EKG & Heart Diagnostics",
+    "desc": "Electrocardiography (EKG) is a quick, painless, and safe test that evaluates your heart rhythm and myocardial health within minutes.",
+    "whenTitle": "When Should You Get an EKG?",
+    "whenList": [
+      "Chest pain, tightness, or discomfort",
+      "Rapid or irregular heartbeat",
+      "Shortness of breath, dizziness, or fatigue",
+      "Frequent blood pressure fluctuations",
+      "Preventive checkups and pre-surgery clearance"
+    ],
+    "priceTitle": "EKG & Cardiology Prices"
+  },
+  "urologPage": {
+    "badge": "Confidential & Professional Care",
+    "title": "Experienced Urologist in Tashkent",
+    "desc": "Our experienced urologist-surgeons at Estelife Medical Center provide personalized, confidential care and effective treatment.",
+    "specialistTitle": "Our Specialist",
+    "servicesTitle": "Urology Services",
+    "priceTitle": "Urology Service Prices",
+    "askTelegram": "Ask on Telegram"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Have a question or want to book an appointment? Leave your details and our team will contact you within 10 minutes.",
+    "formTitle": "Book an Appointment",
+    "nameLabel": "Your Name",
+    "namePlaceholder": "Enter your name",
+    "phoneLabel": "Phone Number",
+    "phonePlaceholder": "+998 99 110 00 33",
+    "submit": "Submit Request",
+    "submitting": "Sending...",
+    "successTitle": "Request Received!",
+    "successDesc": "Your message has been sent successfully. Our specialists will contact you shortly.",
+    "sendAnother": "Send Another Request",
+    "errorName": "Name is required",
+    "errorPhoneReq": "Phone number is required",
+    "errorPhoneInvalid": "Invalid phone number format (e.g. +998991100033)",
+    "errorSubmit": "Failed to send message. Please try again.",
+    "infoTitle": "Contact Information",
+    "addressLabel": "Address",
+    "addressValue": "Tashkent, Sebzor (Uchtepa district, block 26, bld 24a/1)",
+    "hoursLabel": "Working Hours",
+    "hoursValue": "Monday – Sunday, 24/7",
+    "phoneLabelInfo": "Phone Numbers",
+    "emailLabel": "Email"
+  },
+  "footer": {
+    "clinicTitle": "Multidisciplinary «Estelife medical center»",
+    "addressLabel": "Address:",
+    "address": "Sebzor, Tashkent",
+    "hoursLabel": "Hours:",
+    "hours": "Mon–Sun 24/7",
+    "license": "«Estelife Medical Center» • License № L041-01148-78/00287864 (25.12.2020) • Uchtepa district, block 26, building 24a/1, 1st floor",
+    "quickLinks": "Pages",
+    "departments": "Departments",
+    "socials": "Social Media"
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "desc": "Sorry, the page you are looking for does not exist or has been moved."
+  }
 }
